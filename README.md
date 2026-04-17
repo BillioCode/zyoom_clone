@@ -216,15 +216,6 @@ While this is primarily a learning project, suggestions and feedback are welcome
 - Submit a pull request for improvements
 - Share your own learnings and experiences
 
----
-
-## 📧 Contact
-
-If you have any questions about this project or want to connect:
-
-* **GitHub:** [@yourusername](https://github.com/yourusername)
-* **LinkedIn:** [Your Name](https://linkedin.com/in/yourprofile)
-* **Email:** your.email@example.com
 
 ---
 
